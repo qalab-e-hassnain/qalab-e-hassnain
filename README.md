@@ -12,6 +12,7 @@
 [![Contra](https://img.shields.io/badge/Hire_me_on_Contra-000000?style=for-the-badge&logoColor=white)](https://contra.com/qalabhassnainagha)
 [![Arc](https://img.shields.io/badge/Hire_me_on_Arc-5B4CF0?style=for-the-badge&logoColor=white)](https://arc.dev/@qalabhassnainagha)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qalab-e-hassnain)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/qalabhassnainagha)
 [![Profile Views](https://komarev.com/ghpvc/?username=qalab-e-hassnain&style=for-the-badge&color=6AD3F7&label=PROFILE+VIEWS)](https://github.com/qalab-e-hassnain)
 
 </div>
@@ -306,6 +307,11 @@ Most client work is private. Full case studies with architecture diagrams: **[qa
 - Neural Networks and Deep Learning
 - Applied Machine Learning in Python
 - AI for Medical Diagnosis
+
+**🏅 Kaggle badges** *([profile](https://www.kaggle.com/qalabhassnainagha))*
+- API Dataset Creator
+- API Notebook Creator
+- API Model Creator
 
 </td>
 </tr>
