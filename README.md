@@ -308,10 +308,11 @@ Most client work is private. Full case studies with architecture diagrams: **[qa
 - Applied Machine Learning in Python
 - AI for Medical Diagnosis
 
-**🏅 Kaggle badges** *([profile](https://www.kaggle.com/qalabhassnainagha))*
-- API Dataset Creator
-- API Notebook Creator
-- API Model Creator
+**🏅 Kaggle badges**
+
+[![API Dataset Creator](https://img.shields.io/badge/Kaggle-API%20Dataset%20Creator-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/qalabhassnainagha)<br/>
+[![API Notebook Creator](https://img.shields.io/badge/Kaggle-API%20Notebook%20Creator-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/qalabhassnainagha)<br/>
+[![API Model Creator](https://img.shields.io/badge/Kaggle-API%20Model%20Creator-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/qalabhassnainagha)
 
 </td>
 </tr>
